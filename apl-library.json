@@ -1,20 +1,20 @@
 {
-  "name": "semanticapi_cli",
-  "package": "semanticapi-cli",
-  "version": "1.0.0",
-  "title": "مكتبة semanticapi_cli — مكتبة semanticapi_cli للغة APL للغة APL",
-  "description": "مكتبة semanticapi_cli للغة APL. كلمات عربية للغة APL تلف حزمة semanticapi_cli.",
-  "entry": "semanticapi_cli_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "semanticapi-cli"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "semanticapi_cli"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-semanticapi_cli"
+ "name": "semanticapi_cli",
+ "package": "semanticapi-cli",
+ "version": "1.0.0",
+ "title": "مكتبة semanticapi_cli للغة APL",
+ "description": "مكتبة semanticapi_cli للغة APL. كلمات عربية للغة APL تلف حزمة semanticapi_cli.",
+ "entry": "semanticapi_cli_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "semanticapi-cli"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "semanticapi_cli"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-semanticapi_cli"
 }
