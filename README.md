@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة semanticapi_cli للغة APL
 
 مكتبة semanticapi_cli للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `semanticapi_cli`.
